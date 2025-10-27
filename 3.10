@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int n;
+    cout << "Neçə ədəd istədiyinizi daxil edin:";
+    cin >> n;
+    int a = 0, b = 1, c;
+    cout << "Fibonacci ardıcıllığı:";
+    for (int i = 1; i <= n; i++) {
+        cout << a << endl;   
+        c = a + b;          
+        a = b;
+        b = c;
+    }
+return 0;
+}
